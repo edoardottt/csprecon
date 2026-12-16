@@ -175,6 +175,7 @@ In the news 📰
 - [Trickest](https://twitter.com/trick3st/status/1788877498731696256)
 - [Critical Thinking - Bug Bounty Podcast](https://blog.criticalthinkingpodcast.io/p/jason-haddix-returns)
 - [tl;dr sec Newsletter](https://tldrsec.com/p/tldr-sec-225)
+- [Intigriti Bug Bytes Newsletter](https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-242-november-2026)
 
 License 📝
 -------
