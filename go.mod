@@ -7,7 +7,7 @@ require (
 	github.com/edoardottt/golazy v0.1.4
 	github.com/logrusorgru/aurora/v4 v4.0.0
 	github.com/projectdiscovery/goflags v0.2.3
-	github.com/projectdiscovery/gologger v1.1.77
+	github.com/projectdiscovery/gologger v1.1.78
 	github.com/projectdiscovery/mapcidr v1.1.97
 	github.com/projectdiscovery/utils v0.12.0
 	github.com/stretchr/testify v1.12.1
