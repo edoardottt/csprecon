@@ -52,8 +52,8 @@ github.com/projectdiscovery/blackrock v0.0.4 h1:xFqk3gqbLDfJuqfpTer+rtwz3q7JLnz/
 github.com/projectdiscovery/blackrock v0.0.4/go.mod h1:ANUtjDfaVrqB453bzToU+YB4cUbvBRpLvEwoWIwlTss=
 github.com/projectdiscovery/goflags v0.2.4 h1:IUQIdbjAa6zVHnhLrhC6NLhGKF0g+bSRPrP3FKUhNGY=
 github.com/projectdiscovery/goflags v0.2.4/go.mod h1:2S18AoVEC/hhXQvX6UPCj1fzM/pgI1rRuspH6PIsf+A=
-github.com/projectdiscovery/gologger v1.1.77 h1:tP8oClqAw8gJfef4JcB33h5j5ip1Ic2fgkjvZ+0t1dU=
-github.com/projectdiscovery/gologger v1.1.77/go.mod h1:BoyPmlBZS01S62cLWXVqy5UI2fQonRwzR5LY97F7HFU=
+github.com/projectdiscovery/gologger v1.1.78 h1:cAd2YFb6D9ldj4IjNY66QeNi61HyOZoa6SaDXrDV7mE=
+github.com/projectdiscovery/gologger v1.1.78/go.mod h1:8HP9RTUOciVhkR3GdevFuzuk0teGrAYEPr31HxFS27U=
 github.com/projectdiscovery/mapcidr v1.1.97 h1:7FkxNNVXp+m1rIu5Nv/2SrF9k4+LwP8QuWs2puwy+2w=
 github.com/projectdiscovery/mapcidr v1.1.97/go.mod h1:9dgTJh1SP02gYZdpzMjm6vtYFkEHQHoTyaVNvaeJ7lA=
 github.com/projectdiscovery/utils v0.12.0 h1:C+aNE9I1FQkRSPjeCcsSp8g0cNpmO9stT0H/dLqeI1A=
