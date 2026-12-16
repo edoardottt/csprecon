@@ -9,7 +9,7 @@ require (
 	github.com/projectdiscovery/goflags v0.2.4
 	github.com/projectdiscovery/gologger v1.1.77
 	github.com/projectdiscovery/mapcidr v1.1.97
-	github.com/projectdiscovery/utils v0.11.17
+	github.com/projectdiscovery/utils v0.12.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/ratelimit v0.3.1
 	golang.org/x/term v0.48.0
